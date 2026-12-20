@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-19",
-  "lastUpdatedIST": "2026-12-19 22:44 IST",
+  "lastUpdated": "2026-12-20",
+  "lastUpdatedIST": "2026-12-20 22:57 IST",
   "usdInr": {
-    "closing": 92.47,
+    "closing": 92.67,
     "intradayLow": 96.96,
     "baseline": 85.5,
-    "changePercent": 8.2
+    "changePercent": 8.4
   },
   "brentCrude": {
     "current": 87.8,
