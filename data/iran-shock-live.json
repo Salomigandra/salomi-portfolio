@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-24",
-  "lastUpdatedIST": "2026-12-24 00:43 IST",
+  "lastUpdated": "2026-12-25",
+  "lastUpdatedIST": "2026-12-25 00:36 IST",
   "usdInr": {
-    "closing": 92.82,
+    "closing": 92.91,
     "intradayLow": 96.96,
     "baseline": 85.5,
-    "changePercent": 8.6
+    "changePercent": 8.7
   },
   "brentCrude": {
-    "current": 88.02,
+    "current": 88.22,
     "peak": 114.0,
     "baseline": 72.5,
     "unit": "USD/barrel"
